@@ -1,0 +1,167 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+
+/* Navigation Bar */
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ea4c89 !important;
+    font-family: cursive;
+}
+
+.logo span {
+    color: #222222;
+}
+
+.nav-link {
+    color: #333333;
+    font-weight: 600;
+    margin-right: 15px;
+}
+
+.nav-link:hover {
+    color: #ea4c89;
+}
+
+.signin {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 600;
+}
+
+.btn-danger {
+    background-color: #ea4c89;
+    border-color: #ea4c89;
+}
+
+.btn-danger:hover {
+    background-color: #d63378;
+    border-color: #d63378;
+}
+
+
+/* Design Gallery */
+.gallery h2 {
+    font-size: 36px;
+    color: #222222;
+}
+
+.gallery p {
+    font-size: 16px;
+}
+
+
+/* Design Cards */
+.design-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.design-card:hover {
+    transform: translateY(-5px);
+}
+
+.design-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.design-card .card-body {
+    padding: 18px;
+}
+
+.design-card .card-title {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.designer {
+    font-size: 14px;
+    color: #555555;
+    font-weight: 600;
+}
+
+.stats {
+    font-size: 14px;
+    color: #ea4c89;
+}
+
+
+/* Promotional Section */
+.promo-section {
+    background: linear-gradient(120deg, #ea4c89, #ff78a8);
+    color: white;
+}
+
+.promo-section h2 {
+    font-size: 28px;
+}
+
+.promo-section p {
+    font-size: 16px;
+}
+
+.promo-section .btn-light {
+    color: #222222;
+    font-weight: bold;
+}
+
+.promo-section .btn-light:hover {
+    background-color: #eeeeee;
+}
+
+
+/* Footer */
+.footer {
+    background-color: #f8f8f8;
+    border-top: 1px solid #eeeeee;
+    color: #555555;
+    font-size: 14px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #555555;
+    margin-left: 18px;
+}
+
+.footer a:hover {
+    color: #ea4c89;
+}
+
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+
+    .gallery h2 {
+        font-size: 28px;
+    }
+
+    .design-card img {
+        height: 220px;
+    }
+
+    .promo-section {
+        text-align: center;
+    }
+
+    .promo-section h2 {
+        font-size: 23px;
+    }
+
+    .footer a {
+        margin: 0 8px;
+    }
+
+}

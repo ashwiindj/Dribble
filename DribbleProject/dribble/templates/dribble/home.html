@@ -1,0 +1,317 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dribbble Clone</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'dribble/css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm px-3 px-lg-5 py-3">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand logo" href="#">
+                dribbble<span>.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <ul class="navbar-nav me-auto ms-lg-4">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Inspiration</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Find Work</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Learn Design</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Go Pro</a>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+
+                    <a href="#" class="signin">Sign In</a>
+
+                    <a href="#" class="btn btn-danger rounded-pill px-4">
+                        Sign Up
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Design Gallery -->
+    <section class="container-fluid gallery py-5 px-3 px-lg-5">
+
+        <h2 class="text-center fw-bold mb-2">
+            Explore Inspiring Designs
+        </h2>
+
+        <p class="text-center text-muted mb-5">
+            Discover creative work from talented designers around the world.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- Design 1 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card design-card h-100">
+
+                    <img src="{% static 'dribble/images/design1.jpg' %}"
+                         class="card-img-top"
+                         alt="Creative Design">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Creative Landing Page</h5>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="designer">Alex Morgan</span>
+                            <span class="stats">♥ 245 &nbsp; ◉ 3.2k</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Design 2 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card design-card h-100">
+
+                    <img src="{% static 'dribble/images/design2.jpg' %}"
+                         class="card-img-top"
+                         alt="Mobile App Design">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Mobile App UI</h5>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="designer">Sarah Wilson</span>
+                            <span class="stats">♥ 189 &nbsp; ◉ 2.5k</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Design 3 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card design-card h-100">
+
+                    <img src="{% static 'dribble/images/design3.jpg' %}"
+                         class="card-img-top"
+                         alt="Brand Identity">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Brand Identity</h5>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="designer">David Lee</span>
+                            <span class="stats">♥ 320 &nbsp; ◉ 4.1k</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Design 4 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card design-card h-100">
+
+                    <img src="{% static 'dribble/images/design4.jpg' %}"
+                         class="card-img-top"
+                         alt="Shopping Website">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">E-Commerce Website</h5>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="designer">Emma Clark</span>
+                            <span class="stats">♥ 156 &nbsp; ◉ 1.8k</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Design 5 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card design-card h-100">
+
+                    <img src="{% static 'dribble/images/design5.jpg' %}"
+                         class="card-img-top"
+                         alt="Travel Website">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Travel Dashboard</h5>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="designer">James Miller</span>
+                            <span class="stats">♥ 278 &nbsp; ◉ 3.7k</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Design 6 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card design-card h-100">
+
+                    <img src="{% static 'dribble/images/design6.jpg' %}"
+                         class="card-img-top"
+                         alt="Illustration Art">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">Illustration Art</h5>
+
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="designer">Olivia Brown</span>
+                            <span class="stats">♥ 412 &nbsp; ◉ 5.6k</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Promotional Section -->
+    <section class="container-fluid px-3 px-lg-5 my-4">
+
+        <div class="promo-section p-4 p-md-5 rounded-4">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-9">
+
+                    <h2 class="fw-bold">
+                        Find Your Next Design Inspiration
+                    </h2>
+
+                    <p class="mb-0">
+                        Join Dribbble to explore amazing designs and
+                        connect with talented designers worldwide.
+                    </p>
+
+                </div>
+
+                <div class="col-md-3 text-md-end mt-3 mt-md-0">
+
+                    <a href="#" class="btn btn-light rounded-pill px-4 py-2">
+                        Join Dribbble
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer mt-5 py-4">
+
+        <div class="container-fluid px-4">
+
+            <div class="row align-items-center text-center text-md-start">
+
+                <div class="col-md-6">
+
+                    <p class="mb-0">
+                        © 2026 Dribbble Clone |
+                        Created by Ashwiin |
+                        Register No: YOUR_REGISTER_NUMBER
+                    </p>
+
+                </div>
+
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+
+                    <a href="#">About</a>
+                    <a href="#">Help</a>
+                    <a href="#">Contact</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap 5 JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+</html>
